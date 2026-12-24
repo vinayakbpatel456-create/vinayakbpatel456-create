@@ -2,6 +2,10 @@
 
 MBA Marketing student in New York. I speak two languages at work, tech and business, and I enjoy translating between them.
 
+### ⭐ My portfolio
+
+**[vinayakbmarketing.com](https://vinayakbmarketing.com)**: my marketing work, campaign stories and MBA notes, all in one place.
+
 ### 🛠️ The 20 Tools project
 
 I'm building **20 small tools that help everyday people**: to understand what they're buying, to avoid being misled or defrauded, and to solve real problems in daily life.
@@ -25,6 +29,12 @@ Some tools run online, some work offline. Each one has its own repo with a READM
 
 **Progress:** 2 / 20
 
+### 📦 Other projects
+
+| Project | What it is | Try it |
+|---------|------------|--------|
+| [**Ship It**](https://github.com/vinayakbpatel456-create/ship-it) | Carrier comparison dashboard for shipping diamond parcels. MBA course project (QANT 630), using sample shipment data | [▶ Live](https://vinayakbpatel456-create.github.io/ship-it/) |
+
 ### 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/vinayakbpatel)
+[Portfolio](https://vinayakbmarketing.com) · [LinkedIn](https://www.linkedin.com/in/vinayakbpatel)
