@@ -21,7 +21,7 @@ Some tools run online, some work offline. Each one has its own repo with a READM
 | # | Tool | What it helps with | Try it |
 |:-:|------|--------------------|--------|
 | 1 | [**D-Tool** · Diamond Tool](https://github.com/vinayakbpatel456-create/d-tool) | Buying a diamond: see what shape, carat, colour, clarity and inclusions really mean on a 3D stone you control | [▶ Live](https://vinayakbpatel456-create.github.io/d-tool/) |
-| 2 | [**Happy Product Map**](https://github.com/vinayakbpatel456-create/happy-product-map) | Seeing why everyday products win: walk an illustrated island and read the one reason each product stayed on shelves | [▶ Live](https://vinayakbpatel456-create.github.io/happy-product-map/) |
+| 2 | [**Product Verse**](https://github.com/vinayakbpatel456-create/happy-product-map) | Seeing why everyday products win: walk an illustrated island and read the one reason each product stayed on shelves | [▶ Live](https://vinayakbpatel456-create.github.io/happy-product-map/) |
 | 3 | *Coming soon* | | |
 | 4 | *Coming soon* | | |
 | 5 | *Coming soon* | | |
